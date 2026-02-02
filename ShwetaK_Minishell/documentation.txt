@@ -1,0 +1,37 @@
+1. Project Title:  Minishell
+
+2. Name:          Shweta Kamatagi
+
+3. Start date:    26/12/2025
+
+4. End date:      15/01/2026
+
+5. Description:        MiniShell is a Linux-based command-line interpreter developed in C that mimics basic functionalities of the UNIX shell. It supports execution of
+                       built-in and external commands, process creation using fork(), command execution using exec(), signal handling (Ctrl+C, Ctrl+Z), input/output redirection, 
+                       and background process management. The project demonstrates core operating system concepts such as process control, system calls, and inter-process 
+                       communication.
+
+6. Sample input and Output: 
+pwd command:
+minishell$:  pwd 
+/home/bits/minishell
+
+sleep command:
+minishell$:  sleep 10
+^Z
+
+SIGTSTP signal: 
+Stopped: sleep 10 [4258]
+
+jobs command:
+minishell$:  jobs
+[1] Stopped sleep 10 [4258]
+
+ls and wc with '|':
+minishell$:  ls | wc
+      9       9      89  
+
+ls command only with the number of lines:
+minishell$:  ls | wc -l
+9
+                                                                                                                     
